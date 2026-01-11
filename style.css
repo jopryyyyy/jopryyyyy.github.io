@@ -1,0 +1,185 @@
+:root {
+    --navy: #0a1f44;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: url("body.gif") center / cover no-repeat fixed;
+    color: var(--navy);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    background-color: var(--white);
+    color: var(--navy);
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h1 {
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.navbar h1:hover {
+    transform: scale(1.05);
+    color: #163b7a;
+}
+
+.settings-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: var(--navy);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.settings-btn:hover {
+    transform: rotate(20deg) scale(1.15);
+}
+
+.content {
+    max-width: 1000px;
+    margin: 0 auto 50px;
+    padding: 30px 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.profile-section {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid var(--navy);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-pic:hover {
+    transform: scale(1.08);
+    box-shadow: 0 12px 30px rgba(10, 31, 68, 0.35);
+}
+
+.profile-pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.profile-name {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.profile-info {
+    font-size: 14px;
+}
+
+.flip-card {
+    perspective: 1000px;
+    cursor: pointer;
+}
+
+.flip-card-inner {
+    position: relative;
+    height: 260px;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner,
+.flip-card.flipped .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 18px;
+    padding: 30px;
+    backface-visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.flip-card-back {
+    transform: rotateY(180deg);
+    flex-direction: column;
+}
+
+.hobbies {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.hobbies a {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 12px 18px;
+    border-radius: 999px;
+    text-decoration: none;
+    transition: transform 0.25s ease;
+}
+
+.hobbies a:hover {
+    transform: scale(1.12);
+}
+
+footer {
+    margin-top: auto;
+    background-color: var(--white);
+    color: var(--navy);
+    text-align: center;
+    padding: 12px 20px;
+    font-size: 13px;
+}
+
+.social-link {
+    display: inline-flex;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 6px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.social-link:hover {
+    transform: translateY(-4px) scale(1.1);
+    box-shadow: 0 8px 20px rgba(10, 31, 68, 0.3);
+}
+
+.social-link img {
+    width: 18px;
+    height: 18px;
+}

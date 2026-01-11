@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jihan Pascual | Personal Website</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<nav class="navbar">
+    <h1 tabindex="0">My Personal Website</h1>
+    <button class="settings-btn" aria-label="Settings">⚙️</button>
+</nav>
+
+
+<main class="content">
+
+   
+    <section class="profile-section">
+        <div class="profile-pic">
+            <img src="pfp.jpg" alt="Portrait of Jihan Luiz I. Pascual">
+        </div>
+        <h2 class="profile-name">Jihan Luiz I. Pascual</h2>
+        <p class="profile-info">14 years old • Sampaloc, Manila</p>
+    </section>
+
+    
+    <article class="flip-card" tabindex="0">
+        <div class="flip-card-inner">
+            <div class="flip-card-front">
+                <h3>About Me</h3>
+            </div>
+            <div class="flip-card-back">
+                <p>
+                    Hi! I’m Jihan Luiz I. Pascual, born on January 17, 2011.
+                    I live in Sampaloc, Manila. I enjoy music, sports,
+                    and video games while learning new things.
+                </p>
+            </div>
+        </div>
+    </article>
+
+ 
+    <article class="flip-card" tabindex="0">
+        <div class="flip-card-inner">
+            <div class="flip-card-front">
+                <h3>Personal Information</h3>
+            </div>
+            <div class="flip-card-back">
+                <ul>
+                    <li><strong>Age:</strong> 14</li>
+                    <li><strong>Birthdate:</strong> January 17, 2011</li>
+                    <li><strong>Location:</strong> Sampaloc, Manila</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+
+    <article class="flip-card" tabindex="0">
+        <div class="flip-card-inner">
+            <div class="flip-card-front">
+                <h3>Hobbies</h3>
+            </div>
+            <div class="flip-card-back">
+                <div class="hobbies">
+                    <a href="https://www.youtube.com/watch?v=IhhjcB2ZjIM" target="_blank">🎮 Video Games</a>
+                    <a href="https://www.youtube.com/watch?v=1fjhIWJSxfw" target="_blank">🏀 Basketball</a>
+                    <a href="https://www.youtube.com/watch?v=sJJp8pHylbA" target="_blank">🎸 Guitar</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+</main>
+
+
+<footer>
+    <a href="https://www.facebook.com/share/17ZPuBchTb/"
+       target="_blank"
+       rel="noopener"
+       class="social-link"
+       aria-label="Facebook profile">
+        <img src="facebook.png" alt="Facebook icon">
+    </a>
+    <p>© 2026 Jihan Luiz I. Pascual</p>
+</footer>
+
+<script>
+    document.querySelectorAll('.flip-card').forEach(card => {
+        card.addEventListener('click', () => {
+            card.classList.toggle('flipped');
+        });
+    });
+</script>
+
+</body>
+</html>
